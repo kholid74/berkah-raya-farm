@@ -13,6 +13,12 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "berkah-raya-farm.vercel.app" }],
+      "destination": "https://berkah.demo.kalsara.id/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "berkah-raya-farm.vercel.app" }],
       "destination": "https://berkah.demo.kalsara.id/:path*",
